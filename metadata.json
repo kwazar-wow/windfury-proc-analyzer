@@ -1,0 +1,5 @@
+{
+  "name": "Windfury Analyzer",
+  "description": "Analyzes Windfury Weapon efficiency from combat logs.",
+  "requestFramePermissions": []
+}
